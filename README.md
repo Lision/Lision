@@ -17,6 +17,7 @@
 
 ## Current Projects
 
+- 🪐 [AntigravityBar](https://github.com/Lision/AntigravityBar) - A cute macOS menu bar app for monitoring Antigravity, Codex, and Claude usage quotas
 - 🎨 [ever-craft](https://github.com/Lision/ever-craft) - Evercraft is a collection of opinionated coding-agent skills and workflows
 
 ## Legacy Projects
